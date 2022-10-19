@@ -10,4 +10,8 @@ var = playerXspeed( tells the player how fast to move on the X axis)
 Var = PLAYER_SIZE
 Const = ENEMY_SIZE
 
+Problems:
+Arays took awhile to setup
+sprites didnt work for a week casue of a typo
+
 
